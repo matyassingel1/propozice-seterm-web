@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[83296,["/propozice-seterm-web/_next/static/chunks/0-wkb6jiqu30v.js","/propozice-seterm-web/_next/static/chunks/0-gebb9vq-w31.js","/propozice-seterm-web/_next/static/chunks/0mavfr6mixy59.js","/propozice-seterm-web/_next/static/chunks/0u~jw15uov6bm.js"],"default"]
+3:I[76848,["/propozice-seterm-web/_next/static/chunks/0-wkb6jiqu30v.js","/propozice-seterm-web/_next/static/chunks/0-gebb9vq-w31.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/propozice-seterm-web/_next/static/chunks/0mavfr6mixy59.js","async":true}],["$","script","script-1",{"src":"/propozice-seterm-web/_next/static/chunks/0u~jw15uov6bm.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"LOz1gRnvJVOqupQCgrXbe"}
+5:null
